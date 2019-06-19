@@ -1,6 +1,6 @@
 Welcome to the Linux wiki!
-1. # 标题 1
+1. # vim
+## Tab 键缩进
+## 方法
 
 
-
-1. ## 标题 2
